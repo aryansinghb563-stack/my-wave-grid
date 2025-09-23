@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import Square from '../Square';
+import Square from './square';
 import './Grid.css';
 
 const rows = 15;
