@@ -1,17 +1,13 @@
 {
-  "build": {
-    "env": {
-      "NODE_ENV": "production"
-    },
-    "commands": ["npm install", "npm run build"],
-    "outputDirectory": "dist"
+  "env": {
+    "NODE_ENV": "production"
   },
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
   "routes": [
     {
       "src": "/(.*)",
       "dest": "/"
     }
-  ],
-  "installCommand": "npm install",
-  "buildCommand": "npm run build"
+  ]
 }
